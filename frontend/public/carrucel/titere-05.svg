@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#dff2de"/>
+  <rect y="522" width="1200" height="278" fill="#7ebd7a"/>
+  <circle cx="600" cy="242" r="120" fill="#f0c59d"/>
+  <circle cx="550" cy="228" r="15" fill="#251f1c"/>
+  <circle cx="650" cy="228" r="15" fill="#251f1c"/>
+  <path d="M545 294c30 24 80 24 110 0" fill="none" stroke="#8c4730" stroke-width="11" stroke-linecap="round"/>
+  <path d="M490 184c28-66 202-94 228 0-68-18-148-18-228 0z" fill="#2e6d57"/>
+  <rect x="486" y="372" width="228" height="220" rx="42" fill="#e98f58"/>
+  <rect x="384" y="424" width="118" height="38" rx="19" fill="#f0c59d"/>
+  <rect x="698" y="424" width="118" height="38" rx="19" fill="#f0c59d"/>
+  <rect x="558" y="580" width="24" height="220" fill="#71543f"/>
+  <rect x="620" y="580" width="24" height="220" fill="#71543f"/>
+  <text x="70" y="100" fill="#34604f" font-family="Verdana" font-size="54">Titere de nino 5</text>
+</svg>
